@@ -5,7 +5,7 @@
 
 ![hi](https://file.garden/ax-BaitupQYXPhC4/IMG_4164.png)
 
-![](https://komarev.com/ghpvc/?username=reggression&style=plastic&label=doggies&color=bb182e)
+![](https://komarev.com/ghpvc/?username=reggression&style=flat&label=doggies&color=350616)
 
 | [fluffle](https://fluffle.cc/witnessme) | [新book](https://pyeonghwa.atabook.org) | [sp](https://haopeace.straw.page) |
 | --- | --- | --- |
